@@ -5,3 +5,5 @@
 [- Actores relevantes](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Actores-relevantes)
 
 [- Diagrama de contexto](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Actores-relevantes)
+
+[- Modelo de dominio](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Actores-relevantes)
