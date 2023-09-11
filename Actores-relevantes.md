@@ -1,4 +1,4 @@
-Medico Derivante -> Actor el cual deriva al paciente a la realización de exámenes.
+Medico Derivante --> Actor el cual deriva al paciente a la realización de exámenes.
 
 Pacientes-> Cliente el cual se le otorga el servicio de imagenología, es a quien se le tiene un registro de datos de la consulta y resultados.
 
