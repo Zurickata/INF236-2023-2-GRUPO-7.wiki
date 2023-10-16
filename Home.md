@@ -8,6 +8,6 @@
 
 * [Modelo de dominio](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Modelo-de-dominio)
 
-* [Diagramas de secuencias](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Diagrama-de-secuencia)
+* [Diagramas de secuencias](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Diagramas-de-secuencias)
 
 * [Evidencias](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Evidencia)
