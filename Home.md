@@ -10,4 +10,4 @@
 
 * [Diagramas de secuencias](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Diagrama-de-secuencia)
 
-* [Evidencias](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Diagrama-de-secuencia)
+* [Evidencias](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Evidencia)
