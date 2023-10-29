@@ -1,4 +1,4 @@
-Dado la historia de usuario " Agendar hora " generamos la siguiente vista de usuario: 
+Dado la historia de usuario "Agendar hora" generamos la siguiente vista de usuario: 
 
 \
 Comienza con un registro de usuario, en donde la persona que registre los datos del paciente pueda identificar a éste. 
