@@ -1,13 +1,15 @@
 Dado la historia de usuario " Agendar hora " generamos la siguiente vista de usuario: 
 
+\
 Comienza con un registro de usuario, en donde la persona que registre los datos del paciente pueda identificar a éste. 
 
-
+\
 ![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93001196/b75ebf7b-7d58-48a4-873f-02fc1d69a8fd)
 
-
+\
 En la siguiente sección se debe ingresar la fecha y hora en la cual se va a atender el paciente, para hacer un registro exitoso se debe seleccionar de manera correcta estos campos.
 
+\
 ![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93001196/f6e9f1ac-aecb-4445-9bcc-1d95fbd0bf0f)
 ![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93001196/98ae987f-1906-4b89-adec-3ea74788870a)
 ![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93001196/fc0d76b6-3efd-4b86-97d0-903af092a733)
