@@ -14,3 +14,9 @@ En la siguiente sección se debe ingresar la fecha y hora en la cual se va a ate
 ![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93001196/98ae987f-1906-4b89-adec-3ea74788870a)
 ![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93001196/fc0d76b6-3efd-4b86-97d0-903af092a733)
 ![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93001196/398301ae-ab7c-4b3e-aa02-bf3dd11db19c)
+
+\
+En la siguiente sección hay capturas del código JS (no del css puesto que este sólo define el aspecto visual, no funcional).
+
+![cod1](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/12f7335d-43ae-4657-b49f-66d053b098c7)
+![cod2](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/1e48cc4e-f51f-45bf-a5a5-5dc2d629da10)
