@@ -13,3 +13,5 @@
 * [Evidencias](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Evidencia)
 
 * [Uso del prototipo](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Uso-del-prototipo)
+
+* [Avances Lineamiento 5](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Uso-del-prototipo)
