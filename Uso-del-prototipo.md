@@ -20,3 +20,11 @@ En la siguiente sección hay capturas del código JS (no del css puesto que este
 
 ![cod1](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/12f7335d-43ae-4657-b49f-66d053b098c7)
 ![cod2](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/1e48cc4e-f51f-45bf-a5a5-5dc2d629da10)
+
+
+\
+En la siguiente sección hay capturas de las vistas actualmente
+
+![anal2](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/d43062c5-550d-4568-9a90-7c65b6443fbf)
+![calendario](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/9a9675ff-980c-4b9e-a3b6-e52b613a4e82)
+![editar](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/63e4b729-32a3-4f91-a4ae-b1379282faff)
