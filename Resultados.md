@@ -1,1 +1,1 @@
-Aquí estarán los resultados :)
+Como grupo consideramos el proyecto parcialmente exitoso, debido a que se pudieron cumplir la mayoría de los objetivos propuestos y las HU. Sin embargo, debido a falta de tiempo (fin de semestre), la sección donde se pensaba visualizar los datos del paciente no se vio implementada dentro del Backend. Aun así, se tuvo un buen manejo general de la base de datos y las herramientas de node.js, por lo que consideramos el proyecto una buena experiencia en general.
