@@ -18,4 +18,4 @@
 
 * [Avances H6-7](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Avances-H6‐7)
 
-* [Resultados](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Avances-H6‐7)
+* [Resultados](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/wiki/Resultados)
