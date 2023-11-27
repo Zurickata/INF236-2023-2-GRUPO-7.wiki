@@ -14,4 +14,13 @@ Ahora algo de código (server):
 ![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/208b0d20-df7c-4c04-ba9b-4d089eb29e74)
 
 Ahora algo de código (client):
-
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/ee16b85d-7700-4866-b3d4-914da694d836)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/5cf95fb2-8f38-4b3e-8276-b54834707814)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/34c2b3c3-5c4c-4319-8c5b-4d7da4c0e167)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/52c7d94d-55b2-4acc-b942-5f8443cb2fdc)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/80e6474b-354a-46bd-92a1-ebc269709dfc)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/ba2c0daf-9269-4d96-b4dd-e4ddba3d834c)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/9e3d8392-471e-4bc6-adf0-73dce54a571c)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/a7f501fd-f2a0-49af-8d7f-218d85c55a72)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/144a8af9-81f7-49f6-a8ed-dfddbb6d8c0e)
+![image](https://github.com/Zurickata/INF236-2023-2-GRUPO-7/assets/93844418/d44f8a20-2600-479a-8398-1bef478669f1)
